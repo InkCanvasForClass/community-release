@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "track": "net6",
+  "revision": 2026122801,
+  "issuedAt": "2026-12-28T00:00:00Z",
+  "expiresAt": "2027-06-28T00:00:00Z",
+  "latest": "1.8.1.8",
+  "rolloutPercent": 100,
+  "minimumUpdaterVersion": "1.8.1.8",
+  "steps": [],
+  "revokedVersions": [],
+  "packages": {},
+  "deviceOverrides": {}
+}

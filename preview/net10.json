@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "channel": "preview",
+  "track": "net10",
+  "revision": 2026122801,
+  "issuedAt": "2026-12-28T00:00:00Z",
+  "expiresAt": "2027-06-28T00:00:00Z",
+  "latest": "1.8.1.10-preview1",
+  "rolloutPercent": 100,
+  "minimumUpdaterVersion": "1.8.1.8",
+  "steps": [
+    {
+      "targetRuntime": "net10",
+      "severity": "optional",
+      "target": "1.8.1.10-preview1",
+      "from": {
+        "maxExclusive": "1.8.1.10-preview1",
+        "minInclusive": "1.8.1.8"
+      },
+      "reason": "1.8.1.10 preview migration from policy-capable bridge",
+      "id": "to-1.8.1.10-preview1"
+    }
+  ],
+  "revokedVersions": [],
+  "packages": {
+    "1.8.1.10-preview1": {
+      "manifestSha256": "27787b71654c1e5d01659a89f562f91766ed727d28c2917a2d2b078756c65783",
+      "releaseTag": "1.8.1.10-preview1",
+      "manifest": "InkCanvasForClass.CE.1.8.1.10-preview1.manifest.json"
+    }
+  },
+  "deviceOverrides": {}
+}
