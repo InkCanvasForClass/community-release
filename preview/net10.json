@@ -2,34 +2,23 @@
   "schemaVersion": 1,
   "channel": "preview",
   "track": "net10",
-  "revision": 2026122805,
-  "issuedAt": "2026-12-28T15:30:16Z",
-  "expiresAt": "2027-06-26T15:30:16Z",
+  "revision": 2026122806,
+  "issuedAt": "2026-12-28T23:47:44Z",
+  "expiresAt": "2027-06-26T23:47:44Z",
   "latest": "1.8.1.10-preview3",
   "rolloutPercent": 100,
   "minimumUpdaterVersion": "1.8.1.8",
   "steps": [
     {
-      "id": "release-1.8.1.10-preview2",
       "from": {
-        "minInclusive": "1.8.1.8",
-        "maxExclusive": "1.8.1.10-preview2"
+        "maxExclusive": "1.8.1.10-preview3",
+        "minInclusive": "1.8.1.8"
       },
-      "target": "1.8.1.10-preview2",
-      "severity": "optional",
-      "targetRuntime": "net10",
-      "reason": "Published preview release 1.8.1.10-preview2"
-    },
-    {
       "id": "release-1.8.1.10-preview3",
-      "from": {
-        "minInclusive": "1.8.1.10-preview2",
-        "maxExclusive": "1.8.1.10-preview3"
-      },
-      "target": "1.8.1.10-preview3",
-      "severity": "optional",
       "targetRuntime": "net10",
-      "reason": "Published preview release 1.8.1.10-preview3"
+      "severity": "optional",
+      "reason": "Published preview release 1.8.1.10-preview3",
+      "target": "1.8.1.10-preview3"
     }
   ],
   "revokedVersions": [],
