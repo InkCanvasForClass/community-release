@@ -2,14 +2,32 @@
   "schemaVersion": 1,
   "channel": "stable",
   "track": "net6",
-  "revision": 2026122801,
-  "issuedAt": "2026-12-28T00:00:00Z",
-  "expiresAt": "2027-06-28T00:00:00Z",
-  "latest": "1.8.1.8",
+  "revision": 2026122802,
+  "issuedAt": "2026-12-29T05:22:01Z",
+  "expiresAt": "2027-06-27T05:22:01Z",
+  "latest": "1.8.1.11",
   "rolloutPercent": 100,
   "minimumUpdaterVersion": "1.8.1.8",
-  "steps": [],
+  "steps": [
+    {
+      "id": "release-1.8.1.11",
+      "from": {
+        "minInclusive": "1.8.1.8",
+        "maxExclusive": "1.8.1.11"
+      },
+      "target": "1.8.1.11",
+      "severity": "optional",
+      "targetRuntime": "net6",
+      "reason": "Published stable release 1.8.1.11"
+    }
+  ],
   "revokedVersions": [],
-  "packages": {},
+  "packages": {
+    "1.8.1.11": {
+      "releaseTag": "1.8.1.11",
+      "manifest": "InkCanvasForClass.CE.1.8.1.11.manifest.json",
+      "manifestSha256": "25b25948d13978b87668fe9e01489e3faa226982392151647a100e9082a881d2"
+    }
+  },
   "deviceOverrides": {}
 }
