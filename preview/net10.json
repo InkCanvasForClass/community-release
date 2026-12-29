@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channel": "preview",
   "track": "net10",
-  "revision": 2026122806,
-  "issuedAt": "2026-12-28T23:47:44Z",
-  "expiresAt": "2027-06-26T23:47:44Z",
+  "revision": 2026122807,
+  "issuedAt": "2026-12-29T05:46:52Z",
+  "expiresAt": "2027-06-27T05:46:52Z",
   "latest": "1.8.1.10-preview3",
   "rolloutPercent": 100,
   "minimumUpdaterVersion": "1.8.1.8",
@@ -29,7 +29,7 @@
       "manifestSha256": "4a55be9d048807fa5538d41cd547e07017e256c091b94312c5ab2c1a1116b378"
     },
     "1.8.1.10-preview3": {
-      "releaseTag": "1.8.1.10-preview3",
+      "releaseTag": "1.8.1.10-preview3-net10",
       "manifest": "InkCanvasForClass.CE.1.8.1.10-preview3.manifest.json",
       "manifestSha256": "0061a702d469243b6848b1c89b72ce489e4c3c9b56138642388b0683b2df7434"
     }
