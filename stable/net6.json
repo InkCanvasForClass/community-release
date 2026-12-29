@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channel": "stable",
   "track": "net6",
-  "revision": 2026122804,
-  "issuedAt": "2026-12-29T06:10:20Z",
-  "expiresAt": "2027-06-27T06:10:20Z",
+  "revision": 2026122805,
+  "issuedAt": "2026-12-29T06:11:05Z",
+  "expiresAt": "2027-06-27T06:11:05Z",
   "latest": "1.8.1.11",
   "rolloutPercent": 100,
   "minimumUpdaterVersion": "1.8.1.8",
@@ -26,7 +26,7 @@
     "1.8.1.11": {
       "releaseTag": "1.8.1.11",
       "manifest": "InkCanvasForClass.CE.1.8.1.11.manifest.json",
-      "manifestSha256": "25b25948d13978b87668fe9e01489e3faa226982392151647a100e9082a881d2"
+      "manifestSha256": "8f5be463f0b13048482314ad8a5f813e69c064a234b85102a98327f28b139498"
     }
   },
   "deviceOverrides": {}
