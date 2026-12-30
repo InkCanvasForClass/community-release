@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "channel": "preview",
   "track": "net10",
-  "revision": 2026122808,
-  "issuedAt": "2026-12-29T07:32:34Z",
-  "expiresAt": "2027-06-27T07:32:34Z",
-  "latest": "1.8.1.10-preview4",
+  "revision": 2026122809,
+  "issuedAt": "2026-12-30T14:38:57Z",
+  "expiresAt": "2027-06-28T14:38:57Z",
+  "latest": "1.8.1.13-preview1",
   "rolloutPercent": 100,
   "minimumUpdaterVersion": "1.8.1.8",
   "steps": [
@@ -19,6 +19,17 @@
       "targetRuntime": "net10",
       "severity": "optional",
       "reason": "Published preview release 1.8.1.10-preview4"
+    },
+    {
+      "id": "release-1.8.1.13-preview1",
+      "from": {
+        "minInclusive": "1.8.1.10-preview4",
+        "maxExclusive": "1.8.1.13-preview1"
+      },
+      "target": "1.8.1.13-preview1",
+      "severity": "optional",
+      "targetRuntime": "net10",
+      "reason": "Published preview release 1.8.1.13-preview1"
     }
   ],
   "revokedVersions": [],
@@ -37,6 +48,11 @@
       "releaseTag": "1.8.1.10-preview4-net10",
       "manifest": "InkCanvasForClass.CE.1.8.1.10-preview4.manifest.json",
       "manifestSha256": "eb8db04a617473856423936bb644e60e9ba3b9bfcf9b22ec013353ba33f08452"
+    },
+    "1.8.1.13-preview1": {
+      "releaseTag": "1.8.1.13-preview1",
+      "manifest": "InkCanvasForClass.CE.1.8.1.13-preview1.manifest.json",
+      "manifestSha256": "b6b0037bac65d3b2dba0caa031cddcff72bc4ad099f9b85869f878f35feadc0d"
     }
   },
   "deviceOverrides": {}
