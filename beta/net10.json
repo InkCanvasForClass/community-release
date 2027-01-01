@@ -2,14 +2,32 @@
   "schemaVersion": 1,
   "channel": "beta",
   "track": "net10",
-  "revision": 2026122802,
-  "issuedAt": "2026-12-28T00:00:00Z",
-  "expiresAt": "2027-06-28T00:00:00Z",
-  "latest": "1.8.1.9",
+  "revision": 2026122803,
+  "issuedAt": "2027-01-01T02:33:05Z",
+  "expiresAt": "2027-06-30T02:33:05Z",
+  "latest": "1.8.1.13-beta2",
   "rolloutPercent": 100,
   "minimumUpdaterVersion": "1.8.1.8",
-  "steps": [],
+  "steps": [
+    {
+      "id": "release-1.8.1.13-beta2",
+      "from": {
+        "minInclusive": "1.8.1.9",
+        "maxExclusive": "1.8.1.13-beta2"
+      },
+      "target": "1.8.1.13-beta2",
+      "severity": "optional",
+      "targetRuntime": "net10",
+      "reason": "Published beta release 1.8.1.13-beta2"
+    }
+  ],
   "revokedVersions": [],
-  "packages": {},
+  "packages": {
+    "1.8.1.13-beta2": {
+      "releaseTag": "1.8.1.13-beta2",
+      "manifest": "InkCanvasForClass.CE.1.8.1.13-beta2.manifest.json",
+      "manifestSha256": "a63f9da8048910c560400fd3a2d60a70749a0bc0c3d21f5903aa09221fa5c455"
+    }
+  },
   "deviceOverrides": {}
 }
